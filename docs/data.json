@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:25:12.885Z",
+ "updated": "2026-12-17T19:44:12.345Z",
  "profile": {
   "presence": {
    "online": false,
@@ -11,10 +11,10 @@
   "onlineId": "Stein_fsx11",
   "avatar": "http://static-resource.np.community.playstation.net/avatar_s/WWS_A/A2001_s.png",
   "level": 138,
-  "levelProgress": 50,
+  "levelProgress": 66,
   "tier": 2,
   "earned": {
-   "bronze": 359,
+   "bronze": 360,
    "silver": 59,
    "gold": 25,
    "platinum": 0
@@ -26,9 +26,9 @@
   "name": "Grand Theft Auto VI",
   "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png",
   "platform": "PS5",
-  "progress": 18,
+  "progress": 20,
   "earned": {
-   "bronze": 13,
+   "bronze": 14,
    "silver": 0,
    "gold": 0,
    "platinum": 0
@@ -39,7 +39,7 @@
    "gold": 2,
    "platinum": 1
   },
-  "lastPlayed": "2026-12-17T13:56:34Z",
+  "lastPlayed": "2026-12-17T17:40:39Z",
   "minutes": 4596,
   "firstPlayed": "2026-11-19T13:49:41.290000Z",
   "lastPlayedGame": "2026-12-17T12:28:47.540000Z",
@@ -105,7 +105,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-12-13T17:39:09Z",
-    "rarity": 26.5,
+    "rarity": 26.6,
     "progress": null,
     "target": null
    },
@@ -118,7 +118,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 11.9,
+    "rarity": 12,
     "progress": null,
     "target": null
    },
@@ -131,7 +131,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 9.9,
+    "rarity": 10,
     "progress": null,
     "target": null
    },
@@ -157,7 +157,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-12-13T17:21:10Z",
-    "rarity": 26.6,
+    "rarity": 26.7,
     "progress": null,
     "target": null
    },
@@ -170,7 +170,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 16.8,
+    "rarity": 16.9,
     "progress": null,
     "target": null
    },
@@ -183,7 +183,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 13.9,
+    "rarity": 14,
     "progress": null,
     "target": null
    },
@@ -196,7 +196,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 13.6,
+    "rarity": 13.7,
     "progress": null,
     "target": null
    },
@@ -209,7 +209,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 11.5,
+    "rarity": 11.6,
     "progress": null,
     "target": null
    },
@@ -223,7 +223,7 @@
     "earned": false,
     "earnedAt": null,
     "rarity": 0.1,
-    "progress": "55",
+    "progress": "58",
     "target": "100"
    },
    {
@@ -236,7 +236,7 @@
     "earned": false,
     "earnedAt": null,
     "rarity": 0.1,
-    "progress": "8",
+    "progress": "9",
     "target": "250"
    },
    {
@@ -300,7 +300,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 21.4,
+    "rarity": 21.5,
     "progress": null,
     "target": null
    },
@@ -326,7 +326,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 16.8,
+    "rarity": 16.9,
     "progress": null,
     "target": null
    },
@@ -352,7 +352,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 16.1,
+    "rarity": 16.2,
     "progress": null,
     "target": null
    },
@@ -391,7 +391,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 10.1,
+    "rarity": 10.2,
     "progress": null,
     "target": null
    },
@@ -404,7 +404,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 1,
+    "rarity": 1.1,
     "progress": "0",
     "target": "18"
    },
@@ -469,7 +469,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-12-11T20:24:43Z",
-    "rarity": 30.3,
+    "rarity": 30.4,
     "progress": null,
     "target": null
    },
@@ -482,7 +482,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 2.6,
+    "rarity": 2.7,
     "progress": null,
     "target": null
    },
@@ -521,7 +521,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 2.3,
+    "rarity": 2.4,
     "progress": null,
     "target": null
    },
@@ -547,7 +547,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-11-22T22:06:29Z",
-    "rarity": 9.1,
+    "rarity": 9.2,
     "progress": null,
     "target": null
    },
@@ -573,7 +573,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 5.9,
+    "rarity": 6,
     "progress": null,
     "target": null
    },
@@ -599,7 +599,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 6,
+    "rarity": 6.1,
     "progress": "6",
     "target": "9"
    },
@@ -625,7 +625,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 11.2,
+    "rarity": 11.3,
     "progress": null,
     "target": null
    },
@@ -638,7 +638,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-12-09T21:17:29Z",
-    "rarity": 29.4,
+    "rarity": 29.5,
     "progress": null,
     "target": null
    },
@@ -651,7 +651,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 15.2,
+    "rarity": 15.3,
     "progress": null,
     "target": null
    },
@@ -664,7 +664,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-11-21T22:30:35Z",
-    "rarity": 10,
+    "rarity": 10.1,
     "progress": null,
     "target": "500"
    },
@@ -714,10 +714,10 @@
     "type": "bronze",
     "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/3f99687e-7963-4507-9f6e-af999898cdb1.png",
     "hidden": false,
-    "earned": false,
-    "earnedAt": null,
-    "rarity": 17.9,
-    "progress": "179700",
+    "earned": true,
+    "earnedAt": "2026-12-17T17:40:39Z",
+    "rarity": 18,
+    "progress": null,
     "target": "250000"
    },
    {
@@ -729,7 +729,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-11-22T23:07:18Z",
-    "rarity": 36.7,
+    "rarity": 36.9,
     "progress": null,
     "target": "100000"
    },
@@ -742,7 +742,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 11.2,
+    "rarity": 11.3,
     "progress": "1",
     "target": "8"
    },
@@ -755,7 +755,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-12-07T18:33:42Z",
-    "rarity": 13.9,
+    "rarity": 14,
     "progress": null,
     "target": "10"
    }
@@ -768,9 +768,9 @@
    "name": "Grand Theft Auto VI",
    "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png",
    "platform": "PS5",
-   "progress": 18,
+   "progress": 20,
    "earned": {
-    "bronze": 13,
+    "bronze": 14,
     "silver": 0,
     "gold": 0,
     "platinum": 0
@@ -781,7 +781,7 @@
     "gold": 2,
     "platinum": 1
    },
-   "lastPlayed": "2026-12-17T13:56:34Z",
+   "lastPlayed": "2026-12-17T17:40:39Z",
    "minutes": 4596,
    "firstPlayed": "2026-11-19T13:49:41.290000Z",
    "lastPlayedGame": "2026-12-17T12:28:47.540000Z"
