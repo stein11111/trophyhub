@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-18T05:18:06.690Z",
+ "updated": "2026-12-18T12:40:44.825Z",
  "profile": {
   "presence": {
-   "online": false,
+   "online": true,
    "platform": "PS5",
    "lastOnline": "2026-12-16T21:00:28.804Z",
-   "game": null,
-   "gameIcon": null
+   "game": "Gran Turismo™ 7",
+   "gameIcon": "https://image.api.playstation.com/vulcan/ap/rnd/202109/1321/yZ7dpmjtHr1olhutHT57IFRh.png"
   },
   "onlineId": "Stein_fsx11",
   "avatar": "http://static-resource.np.community.playstation.net/avatar_s/WWS_A/A2001_s.png",
-  "level": 138,
+  "level": 139,
   "levelProgress": 66,
   "tier": 2,
   "earned": {
-   "bronze": 360,
+   "bronze": 366,
    "silver": 59,
    "gold": 25,
    "platinum": 0
@@ -40,9 +40,9 @@
    "platinum": 1
   },
   "lastPlayed": "2026-12-17T17:40:39Z",
-  "minutes": 4596,
+  "minutes": 4918,
   "firstPlayed": "2026-11-19T13:49:41.290000Z",
-  "lastPlayedGame": "2026-12-17T12:28:47.540000Z",
+  "lastPlayedGame": "2026-12-17T18:21:21.450000Z",
   "trophies": [
    {
     "id": 0,
@@ -105,7 +105,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-12-13T17:39:09Z",
-    "rarity": 26.8,
+    "rarity": 26.9,
     "progress": null,
     "target": null
    },
@@ -118,7 +118,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 12.1,
+    "rarity": 12.2,
     "progress": null,
     "target": null
    },
@@ -131,7 +131,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 10.1,
+    "rarity": 10.2,
     "progress": null,
     "target": null
    },
@@ -157,7 +157,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-12-13T17:21:10Z",
-    "rarity": 27,
+    "rarity": 27.1,
     "progress": null,
     "target": null
    },
@@ -170,7 +170,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 17.1,
+    "rarity": 17.2,
     "progress": null,
     "target": null
    },
@@ -196,7 +196,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 13.9,
+    "rarity": 14,
     "progress": null,
     "target": null
    },
@@ -209,7 +209,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 11.7,
+    "rarity": 11.8,
     "progress": null,
     "target": null
    },
@@ -274,7 +274,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 0.2,
+    "rarity": 0.3,
     "progress": "1",
     "target": "14"
    },
@@ -326,7 +326,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 17.1,
+    "rarity": 17.2,
     "progress": null,
     "target": null
    },
@@ -339,7 +339,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 11.3,
+    "rarity": 11.4,
     "progress": null,
     "target": null
    },
@@ -378,7 +378,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 6,
+    "rarity": 6.1,
     "progress": null,
     "target": null
    },
@@ -391,7 +391,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 10.4,
+    "rarity": 10.5,
     "progress": null,
     "target": null
    },
@@ -430,7 +430,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 0.1,
+    "rarity": 0.2,
     "progress": "0",
     "target": "3"
    },
@@ -469,7 +469,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-12-11T20:24:43Z",
-    "rarity": 30.6,
+    "rarity": 30.7,
     "progress": null,
     "target": null
    },
@@ -599,7 +599,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 6.2,
+    "rarity": 6.3,
     "progress": "6",
     "target": "9"
    },
@@ -755,13 +755,37 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-12-07T18:33:42Z",
-    "rarity": 14.2,
+    "rarity": 14.3,
     "progress": null,
     "target": "10"
    }
   ]
  },
  "games": [
+  {
+   "id": "NPWR20919_00",
+   "service": "trophy2",
+   "name": "Gran Turismo 7",
+   "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20919_00/60bfd837-fe18-4546-9d35-70acbd1eccb2.png",
+   "platform": "PS5",
+   "progress": 8,
+   "earned": {
+    "bronze": 6,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+   },
+   "defined": {
+    "bronze": 47,
+    "silver": 4,
+    "gold": 2,
+    "platinum": 1
+   },
+   "lastPlayed": "2026-12-18T11:49:29Z",
+   "minutes": 0,
+   "firstPlayed": null,
+   "lastPlayedGame": null
+  },
   {
    "id": "NPWR21085_00",
    "service": "trophy2",
@@ -782,9 +806,9 @@
     "platinum": 1
    },
    "lastPlayed": "2026-12-17T17:40:39Z",
-   "minutes": 4596,
+   "minutes": 4918,
    "firstPlayed": "2026-11-19T13:49:41.290000Z",
-   "lastPlayedGame": "2026-12-17T12:28:47.540000Z"
+   "lastPlayedGame": "2026-12-17T18:21:21.450000Z"
   },
   {
    "id": "NPWR57637_00",
@@ -926,9 +950,9 @@
     "platinum": 1
    },
    "lastPlayed": "2026-11-21T13:54:41Z",
-   "minutes": 1159,
+   "minutes": 1237,
    "firstPlayed": "2026-11-21T13:43:05.040000Z",
-   "lastPlayedGame": "2026-12-16T21:50:22.180000Z"
+   "lastPlayedGame": "2026-12-17T23:06:02.220000Z"
   },
   {
    "id": "NPWR41319_00",
@@ -1358,9 +1382,9 @@
     "platinum": 1
    },
    "lastPlayed": "2026-06-28T20:46:44Z",
-   "minutes": 2622,
+   "minutes": 2637,
    "firstPlayed": "2023-10-03T11:46:44.600000Z",
-   "lastPlayedGame": "2026-12-16T21:28:45.040000Z"
+   "lastPlayedGame": "2026-12-18T10:14:30.880000Z"
   },
   {
    "id": "NPWR23200_00",
@@ -1382,9 +1406,9 @@
     "platinum": 1
    },
    "lastPlayed": "2026-06-04T08:38:25Z",
-   "minutes": 2622,
+   "minutes": 2637,
    "firstPlayed": "2023-10-03T11:46:44.600000Z",
-   "lastPlayedGame": "2026-12-16T21:28:45.040000Z"
+   "lastPlayedGame": "2026-12-18T10:14:30.880000Z"
   },
   {
    "id": "NPWR09412_00",
