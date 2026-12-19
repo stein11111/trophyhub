@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T21:57:03.740Z",
+ "updated": "2026-12-19T01:16:02.407Z",
  "profile": {
   "presence": {
    "online": false,
    "platform": "PS5",
-   "lastOnline": "2026-12-18T21:00:31.224Z",
+   "lastOnline": "2026-12-19T00:00:25.304Z",
    "game": null,
    "gameIcon": null
   },
@@ -39,10 +39,10 @@
    "gold": 2,
    "platinum": 1
   },
-  "lastPlayed": "2026-12-17T17:40:39Z",
-  "minutes": 4918,
+  "lastPlayed": "2026-12-18T23:21:00Z",
+  "minutes": 4997,
   "firstPlayed": "2026-11-19T13:49:41.290000Z",
-  "lastPlayedGame": "2026-12-17T18:21:21.450000Z",
+  "lastPlayedGame": "2026-12-18T23:22:35.150000Z",
   "trophies": [
    {
     "id": 0,
@@ -92,7 +92,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-11-21T17:09:25Z",
-    "rarity": 56.7,
+    "rarity": 56.8,
     "progress": null,
     "target": null
    },
@@ -105,7 +105,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-12-13T17:39:09Z",
-    "rarity": 27.2,
+    "rarity": 27.3,
     "progress": null,
     "target": null
    },
@@ -118,7 +118,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 12.4,
+    "rarity": 12.5,
     "progress": null,
     "target": null
    },
@@ -131,7 +131,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 10.3,
+    "rarity": 10.4,
     "progress": null,
     "target": null
    },
@@ -157,7 +157,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-12-13T17:21:10Z",
-    "rarity": 27.3,
+    "rarity": 27.4,
     "progress": null,
     "target": null
    },
@@ -170,7 +170,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 17.4,
+    "rarity": 17.5,
     "progress": null,
     "target": null
    },
@@ -183,7 +183,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 14.4,
+    "rarity": 14.5,
     "progress": null,
     "target": null
    },
@@ -209,7 +209,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 12,
+    "rarity": 12.1,
     "progress": null,
     "target": null
    },
@@ -223,7 +223,7 @@
     "earned": false,
     "earnedAt": null,
     "rarity": 0.1,
-    "progress": "58",
+    "progress": "59",
     "target": "100"
    },
    {
@@ -261,7 +261,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 0.7,
+    "rarity": 0.8,
     "progress": "0",
     "target": "42"
    },
@@ -326,7 +326,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 17.4,
+    "rarity": 17.5,
     "progress": null,
     "target": null
    },
@@ -352,7 +352,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 16.6,
+    "rarity": 16.7,
     "progress": null,
     "target": null
    },
@@ -391,7 +391,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 10.6,
+    "rarity": 10.7,
     "progress": null,
     "target": null
    },
@@ -417,7 +417,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 1.7,
+    "rarity": 1.8,
     "progress": null,
     "target": null
    },
@@ -457,7 +457,7 @@
     "earned": false,
     "earnedAt": null,
     "rarity": 0.1,
-    "progress": "16",
+    "progress": "17",
     "target": "50"
    },
    {
@@ -469,7 +469,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-12-11T20:24:43Z",
-    "rarity": 30.9,
+    "rarity": 31,
     "progress": null,
     "target": null
    },
@@ -482,7 +482,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 2.7,
+    "rarity": 2.8,
     "progress": null,
     "target": null
    },
@@ -664,7 +664,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-11-21T22:30:35Z",
-    "rarity": 10.5,
+    "rarity": 10.6,
     "progress": null,
     "target": "500"
    },
@@ -677,7 +677,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 2.6,
+    "rarity": 2.7,
     "progress": null,
     "target": null
    },
@@ -690,7 +690,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 19.9,
+    "rarity": 20,
     "progress": null,
     "target": null
    },
@@ -716,7 +716,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-12-17T17:40:39Z",
-    "rarity": 18.5,
+    "rarity": 18.6,
     "progress": null,
     "target": "250000"
    },
@@ -729,7 +729,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-11-22T23:07:18Z",
-    "rarity": 37.3,
+    "rarity": 37.4,
     "progress": null,
     "target": "100000"
    },
@@ -763,6 +763,30 @@
  },
  "games": [
   {
+   "id": "NPWR21085_00",
+   "service": "trophy2",
+   "name": "Grand Theft Auto VI",
+   "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png",
+   "platform": "PS5",
+   "progress": 20,
+   "earned": {
+    "bronze": 14,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+   },
+   "defined": {
+    "bronze": 46,
+    "silver": 6,
+    "gold": 2,
+    "platinum": 1
+   },
+   "lastPlayed": "2026-12-18T23:21:00Z",
+   "minutes": 4997,
+   "firstPlayed": "2026-11-19T13:49:41.290000Z",
+   "lastPlayedGame": "2026-12-18T23:22:35.150000Z"
+  },
+  {
    "id": "NPWR20919_00",
    "service": "trophy2",
    "name": "Gran Turismo 7",
@@ -785,30 +809,6 @@
    "minutes": 0,
    "firstPlayed": null,
    "lastPlayedGame": null
-  },
-  {
-   "id": "NPWR21085_00",
-   "service": "trophy2",
-   "name": "Grand Theft Auto VI",
-   "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png",
-   "platform": "PS5",
-   "progress": 20,
-   "earned": {
-    "bronze": 14,
-    "silver": 0,
-    "gold": 0,
-    "platinum": 0
-   },
-   "defined": {
-    "bronze": 46,
-    "silver": 6,
-    "gold": 2,
-    "platinum": 1
-   },
-   "lastPlayed": "2026-12-17T17:40:39Z",
-   "minutes": 4918,
-   "firstPlayed": "2026-11-19T13:49:41.290000Z",
-   "lastPlayedGame": "2026-12-17T18:21:21.450000Z"
   },
   {
    "id": "NPWR57637_00",
