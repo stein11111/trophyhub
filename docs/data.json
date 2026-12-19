@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T13:13:50.512Z",
+ "updated": "2026-12-19T17:38:04.094Z",
  "profile": {
   "presence": {
-   "online": false,
+   "online": true,
    "platform": "PS5",
    "lastOnline": "2026-12-19T00:00:25.304Z",
    "game": null,
@@ -11,10 +11,10 @@
   "onlineId": "Stein_fsx11",
   "avatar": "http://static-resource.np.community.playstation.net/avatar_s/WWS_A/A2001_s.png",
   "level": 140,
-  "levelProgress": 33,
+  "levelProgress": 50,
   "tier": 2,
   "earned": {
-   "bronze": 370,
+   "bronze": 371,
    "silver": 59,
    "gold": 25,
    "platinum": 0
@@ -40,9 +40,9 @@
    "platinum": 1
   },
   "lastPlayed": "2026-12-18T23:21:00Z",
-  "minutes": 4997,
+  "minutes": 5007,
   "firstPlayed": "2026-11-19T13:49:41.290000Z",
-  "lastPlayedGame": "2026-12-18T23:22:35.150000Z",
+  "lastPlayedGame": "2026-12-19T16:25:00.020000Z",
   "trophies": [
    {
     "id": 0,
@@ -92,7 +92,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-11-21T17:09:25Z",
-    "rarity": 56.9,
+    "rarity": 57,
     "progress": null,
     "target": null
    },
@@ -105,7 +105,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-12-13T17:39:09Z",
-    "rarity": 27.5,
+    "rarity": 27.6,
     "progress": null,
     "target": null
    },
@@ -118,7 +118,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 12.6,
+    "rarity": 12.7,
     "progress": null,
     "target": null
    },
@@ -131,7 +131,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 10.5,
+    "rarity": 10.6,
     "progress": null,
     "target": null
    },
@@ -157,7 +157,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-12-13T17:21:10Z",
-    "rarity": 27.6,
+    "rarity": 27.7,
     "progress": null,
     "target": null
    },
@@ -170,7 +170,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 17.7,
+    "rarity": 17.8,
     "progress": null,
     "target": null
    },
@@ -183,7 +183,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 14.7,
+    "rarity": 14.8,
     "progress": null,
     "target": null
    },
@@ -196,7 +196,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 14.4,
+    "rarity": 14.5,
     "progress": null,
     "target": null
    },
@@ -209,7 +209,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 12.2,
+    "rarity": 12.3,
     "progress": null,
     "target": null
    },
@@ -326,7 +326,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 17.7,
+    "rarity": 17.8,
     "progress": null,
     "target": null
    },
@@ -339,7 +339,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 11.6,
+    "rarity": 11.7,
     "progress": null,
     "target": null
    },
@@ -352,7 +352,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 16.9,
+    "rarity": 17,
     "progress": null,
     "target": null
    },
@@ -378,7 +378,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 6.3,
+    "rarity": 6.4,
     "progress": null,
     "target": null
    },
@@ -469,7 +469,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-12-11T20:24:43Z",
-    "rarity": 31.2,
+    "rarity": 31.3,
     "progress": null,
     "target": null
    },
@@ -547,7 +547,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-11-22T22:06:29Z",
-    "rarity": 9.5,
+    "rarity": 9.6,
     "progress": null,
     "target": null
    },
@@ -573,7 +573,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 6.3,
+    "rarity": 6.4,
     "progress": null,
     "target": null
    },
@@ -599,7 +599,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 6.5,
+    "rarity": 6.6,
     "progress": "6",
     "target": "9"
    },
@@ -625,7 +625,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 11.8,
+    "rarity": 11.9,
     "progress": null,
     "target": null
    },
@@ -638,7 +638,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-12-09T21:17:29Z",
-    "rarity": 29.9,
+    "rarity": 30,
     "progress": null,
     "target": null
    },
@@ -651,7 +651,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 15.7,
+    "rarity": 15.8,
     "progress": null,
     "target": null
    },
@@ -716,7 +716,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-12-17T17:40:39Z",
-    "rarity": 18.8,
+    "rarity": 18.9,
     "progress": null,
     "target": "250000"
    },
@@ -729,7 +729,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-11-22T23:07:18Z",
-    "rarity": 37.6,
+    "rarity": 37.7,
     "progress": null,
     "target": "100000"
    },
@@ -742,7 +742,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 11.7,
+    "rarity": 11.8,
     "progress": "1",
     "target": "8"
    },
@@ -755,13 +755,37 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-12-07T18:33:42Z",
-    "rarity": 14.7,
+    "rarity": 14.8,
     "progress": null,
     "target": "10"
    }
   ]
  },
  "games": [
+  {
+   "id": "NPWR57637_00",
+   "service": "trophy2",
+   "name": "EA SPORTS FC™ 27 Trophies",
+   "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57637_00/907aaaaf-1bd6-4d1e-b76f-1b9bb5c2fea6.png",
+   "platform": "PS5",
+   "progress": 4,
+   "earned": {
+    "bronze": 3,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+   },
+   "defined": {
+    "bronze": 34,
+    "silver": 9,
+    "gold": 3,
+    "platinum": 1
+   },
+   "lastPlayed": "2026-12-19T15:57:39Z",
+   "minutes": 0,
+   "firstPlayed": null,
+   "lastPlayedGame": null
+  },
   {
    "id": "NPWR21085_00",
    "service": "trophy2",
@@ -782,9 +806,9 @@
     "platinum": 1
    },
    "lastPlayed": "2026-12-18T23:21:00Z",
-   "minutes": 4997,
+   "minutes": 5007,
    "firstPlayed": "2026-11-19T13:49:41.290000Z",
-   "lastPlayedGame": "2026-12-18T23:22:35.150000Z"
+   "lastPlayedGame": "2026-12-19T16:25:00.020000Z"
   },
   {
    "id": "NPWR20919_00",
@@ -806,30 +830,6 @@
     "platinum": 1
    },
    "lastPlayed": "2026-12-18T13:33:28Z",
-   "minutes": 0,
-   "firstPlayed": null,
-   "lastPlayedGame": null
-  },
-  {
-   "id": "NPWR57637_00",
-   "service": "trophy2",
-   "name": "EA SPORTS FC™ 27 Trophies",
-   "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57637_00/907aaaaf-1bd6-4d1e-b76f-1b9bb5c2fea6.png",
-   "platform": "PS5",
-   "progress": 2,
-   "earned": {
-    "bronze": 2,
-    "silver": 0,
-    "gold": 0,
-    "platinum": 0
-   },
-   "defined": {
-    "bronze": 34,
-    "silver": 9,
-    "gold": 3,
-    "platinum": 1
-   },
-   "lastPlayed": "2026-12-15T16:00:43Z",
    "minutes": 0,
    "firstPlayed": null,
    "lastPlayedGame": null
