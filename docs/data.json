@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-20T10:48:39.006Z",
+ "updated": "2026-12-20T16:07:56.681Z",
  "profile": {
   "presence": {
-   "online": false,
+   "online": true,
    "platform": "PS5",
-   "lastOnline": "2026-12-19T19:12:02.696Z",
-   "game": null,
-   "gameIcon": null
+   "lastOnline": "2026-12-20T15:07:11.742Z",
+   "game": "Grand Theft Auto VI",
+   "gameIcon": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png"
   },
   "onlineId": "Stein_fsx11",
   "avatar": "http://static-resource.np.community.playstation.net/avatar_s/WWS_A/A2001_s.png",
-  "level": 140,
-  "levelProgress": 50,
+  "level": 141,
+  "levelProgress": 0,
   "tier": 2,
   "earned": {
-   "bronze": 371,
+   "bronze": 374,
    "silver": 59,
    "gold": 25,
    "platinum": 0
@@ -40,9 +40,9 @@
    "platinum": 1
   },
   "lastPlayed": "2026-12-18T23:21:00Z",
-  "minutes": 5007,
+  "minutes": 5017,
   "firstPlayed": "2026-11-19T13:49:41.290000Z",
-  "lastPlayedGame": "2026-12-19T16:25:00.020000Z",
+  "lastPlayedGame": "2026-12-20T15:17:32.500000Z",
   "trophies": [
    {
     "id": 0,
@@ -66,7 +66,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-11-18T23:40:35Z",
-    "rarity": 95.9,
+    "rarity": 95.8,
     "progress": null,
     "target": null
    },
@@ -79,7 +79,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-11-20T10:22:10Z",
-    "rarity": 65.6,
+    "rarity": 65.7,
     "progress": null,
     "target": null
    },
@@ -92,7 +92,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-11-21T17:09:25Z",
-    "rarity": 57.2,
+    "rarity": 57.3,
     "progress": null,
     "target": null
    },
@@ -105,7 +105,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-12-13T17:39:09Z",
-    "rarity": 28,
+    "rarity": 28.2,
     "progress": null,
     "target": null
    },
@@ -118,7 +118,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 13,
+    "rarity": 13.1,
     "progress": null,
     "target": null
    },
@@ -131,7 +131,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 10.9,
+    "rarity": 11,
     "progress": null,
     "target": null
    },
@@ -144,7 +144,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-11-20T17:28:29Z",
-    "rarity": 61.8,
+    "rarity": 61.9,
     "progress": null,
     "target": null
    },
@@ -157,7 +157,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-12-13T17:21:10Z",
-    "rarity": 28.2,
+    "rarity": 28.3,
     "progress": null,
     "target": null
    },
@@ -170,7 +170,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 18.2,
+    "rarity": 18.3,
     "progress": null,
     "target": null
    },
@@ -183,7 +183,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 15.1,
+    "rarity": 15.2,
     "progress": null,
     "target": null
    },
@@ -196,7 +196,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 14.9,
+    "rarity": 15,
     "progress": null,
     "target": null
    },
@@ -209,7 +209,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 12.6,
+    "rarity": 12.7,
     "progress": null,
     "target": null
    },
@@ -326,7 +326,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 18.1,
+    "rarity": 18.3,
     "progress": null,
     "target": null
    },
@@ -352,7 +352,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 17.4,
+    "rarity": 17.5,
     "progress": null,
     "target": null
    },
@@ -365,7 +365,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 1.4,
+    "rarity": 1.5,
     "progress": "1",
     "target": "8"
    },
@@ -391,7 +391,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 11.2,
+    "rarity": 11.3,
     "progress": null,
     "target": null
    },
@@ -469,7 +469,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-12-11T20:24:43Z",
-    "rarity": 31.6,
+    "rarity": 31.8,
     "progress": null,
     "target": null
    },
@@ -495,7 +495,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-11-20T09:40:42Z",
-    "rarity": 56,
+    "rarity": 56.1,
     "progress": null,
     "target": "100"
    },
@@ -521,7 +521,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 2.5,
+    "rarity": 2.6,
     "progress": null,
     "target": null
    },
@@ -534,7 +534,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 1.5,
+    "rarity": 1.6,
     "progress": null,
     "target": null
    },
@@ -547,7 +547,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-11-22T22:06:29Z",
-    "rarity": 9.7,
+    "rarity": 9.8,
     "progress": null,
     "target": null
    },
@@ -560,7 +560,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 3.3,
+    "rarity": 3.4,
     "progress": "0",
     "target": "5"
    },
@@ -573,7 +573,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 6.5,
+    "rarity": 6.6,
     "progress": null,
     "target": null
    },
@@ -599,7 +599,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 6.8,
+    "rarity": 6.9,
     "progress": "6",
     "target": "9"
    },
@@ -612,7 +612,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 1.6,
+    "rarity": 1.7,
     "progress": null,
     "target": null
    },
@@ -625,7 +625,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 12.2,
+    "rarity": 12.3,
     "progress": null,
     "target": null
    },
@@ -638,7 +638,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-12-09T21:17:29Z",
-    "rarity": 30.2,
+    "rarity": 30.3,
     "progress": null,
     "target": null
    },
@@ -651,7 +651,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 16,
+    "rarity": 16.1,
     "progress": null,
     "target": null
    },
@@ -664,7 +664,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-11-21T22:30:35Z",
-    "rarity": 11.2,
+    "rarity": 11.3,
     "progress": null,
     "target": "500"
    },
@@ -716,7 +716,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-12-17T17:40:39Z",
-    "rarity": 19.3,
+    "rarity": 19.4,
     "progress": null,
     "target": "250000"
    },
@@ -729,7 +729,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-11-22T23:07:18Z",
-    "rarity": 38.1,
+    "rarity": 38.2,
     "progress": null,
     "target": "100000"
    },
@@ -755,13 +755,85 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-12-07T18:33:42Z",
-    "rarity": 15.1,
+    "rarity": 15.2,
     "progress": null,
     "target": "10"
    }
   ]
  },
  "games": [
+  {
+   "id": "NPWR22598_00",
+   "service": "trophy2",
+   "name": "Hell Let Loose",
+   "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22598_00/4484afad-8e94-41ca-a48b-3599f13142c9.png",
+   "platform": "PS5",
+   "progress": 1,
+   "earned": {
+    "bronze": 2,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+   },
+   "defined": {
+    "bronze": 57,
+    "silver": 28,
+    "gold": 4,
+    "platinum": 1
+   },
+   "lastPlayed": "2026-12-20T14:33:58Z",
+   "minutes": 14,
+   "firstPlayed": "2026-12-20T14:23:33.820000Z",
+   "lastPlayedGame": "2026-12-20T14:37:29.970000Z"
+  },
+  {
+   "id": "NPWR00899_00",
+   "service": "trophy",
+   "name": "MOTORSTORM: APOCALYPSE",
+   "icon": "https://image.api.playstation.com/trophy/np/NPWR00899_00_0041650521347243B6FA4991444CAD74F47872BEA1/94B0CBA111ED44756B62DCBF2C6611D0D012A358.PNG",
+   "platform": "PS3",
+   "progress": 0,
+   "earned": {
+    "bronze": 0,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+   },
+   "defined": {
+    "bronze": 36,
+    "silver": 8,
+    "gold": 3,
+    "platinum": 1
+   },
+   "lastPlayed": "2026-12-20T13:29:15Z",
+   "minutes": 0,
+   "firstPlayed": null,
+   "lastPlayedGame": null
+  },
+  {
+   "id": "NPWR16977_00",
+   "service": "trophy",
+   "name": "Tom Clancy's Ghost Recon® Breakpoint",
+   "icon": "https://image.api.playstation.com/trophy/np/NPWR16977_00_00383753760AA47E82535EB0BCA37664E2C5001018/1AEFB68BAA09AD79097094E1410D53568DDC0C15.PNG",
+   "platform": "PS4",
+   "progress": 8,
+   "earned": {
+    "bronze": 6,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+   },
+   "defined": {
+    "bronze": 39,
+    "silver": 9,
+    "gold": 2,
+    "platinum": 1
+   },
+   "lastPlayed": "2026-12-20T13:09:20Z",
+   "minutes": 0,
+   "firstPlayed": null,
+   "lastPlayedGame": null
+  },
   {
    "id": "NPWR57637_00",
    "service": "trophy2",
@@ -806,9 +878,9 @@
     "platinum": 1
    },
    "lastPlayed": "2026-12-18T23:21:00Z",
-   "minutes": 5007,
+   "minutes": 5017,
    "firstPlayed": "2026-11-19T13:49:41.290000Z",
-   "lastPlayedGame": "2026-12-19T16:25:00.020000Z"
+   "lastPlayedGame": "2026-12-20T15:17:32.500000Z"
   },
   {
    "id": "NPWR20919_00",
@@ -1214,30 +1286,6 @@
     "platinum": 1
    },
    "lastPlayed": "2026-08-14T15:48:35Z",
-   "minutes": 0,
-   "firstPlayed": null,
-   "lastPlayedGame": null
-  },
-  {
-   "id": "NPWR16977_00",
-   "service": "trophy",
-   "name": "Tom Clancy's Ghost Recon® Breakpoint",
-   "icon": "https://image.api.playstation.com/trophy/np/NPWR16977_00_00383753760AA47E82535EB0BCA37664E2C5001018/1AEFB68BAA09AD79097094E1410D53568DDC0C15.PNG",
-   "platform": "PS4",
-   "progress": 7,
-   "earned": {
-    "bronze": 5,
-    "silver": 0,
-    "gold": 0,
-    "platinum": 0
-   },
-   "defined": {
-    "bronze": 39,
-    "silver": 9,
-    "gold": 2,
-    "platinum": 1
-   },
-   "lastPlayed": "2026-08-08T16:16:49Z",
    "minutes": 0,
    "firstPlayed": null,
    "lastPlayedGame": null
