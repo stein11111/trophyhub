@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:55:55.661Z",
+ "updated": "2026-12-20T10:48:39.006Z",
  "profile": {
   "presence": {
    "online": false,
@@ -92,7 +92,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-11-21T17:09:25Z",
-    "rarity": 57.1,
+    "rarity": 57.2,
     "progress": null,
     "target": null
    },
@@ -105,7 +105,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-12-13T17:39:09Z",
-    "rarity": 27.9,
+    "rarity": 28,
     "progress": null,
     "target": null
    },
@@ -131,7 +131,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 10.8,
+    "rarity": 10.9,
     "progress": null,
     "target": null
    },
@@ -157,7 +157,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-12-13T17:21:10Z",
-    "rarity": 28.1,
+    "rarity": 28.2,
     "progress": null,
     "target": null
    },
@@ -170,7 +170,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 18.1,
+    "rarity": 18.2,
     "progress": null,
     "target": null
    },
@@ -183,7 +183,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 15,
+    "rarity": 15.1,
     "progress": null,
     "target": null
    },
@@ -196,7 +196,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 14.8,
+    "rarity": 14.9,
     "progress": null,
     "target": null
    },
@@ -209,7 +209,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 12.5,
+    "rarity": 12.6,
     "progress": null,
     "target": null
    },
@@ -287,7 +287,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 1.3,
+    "rarity": 1.4,
     "progress": "2",
     "target": "20"
    },
@@ -339,7 +339,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 11.8,
+    "rarity": 11.9,
     "progress": null,
     "target": null
    },
@@ -352,7 +352,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 17.3,
+    "rarity": 17.4,
     "progress": null,
     "target": null
    },
@@ -378,7 +378,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 6.5,
+    "rarity": 6.6,
     "progress": null,
     "target": null
    },
@@ -417,7 +417,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 1.8,
+    "rarity": 1.9,
     "progress": null,
     "target": null
    },
@@ -443,7 +443,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 0.1,
+    "rarity": 0.2,
     "progress": "0",
     "target": "100"
    },
@@ -482,7 +482,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 2.8,
+    "rarity": 2.9,
     "progress": null,
     "target": null
    },
@@ -495,7 +495,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-11-20T09:40:42Z",
-    "rarity": 55.9,
+    "rarity": 56,
     "progress": null,
     "target": "100"
    },
@@ -625,7 +625,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 12.1,
+    "rarity": 12.2,
     "progress": null,
     "target": null
    },
@@ -664,7 +664,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-11-21T22:30:35Z",
-    "rarity": 11.1,
+    "rarity": 11.2,
     "progress": null,
     "target": "500"
    },
@@ -690,7 +690,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 20.3,
+    "rarity": 20.4,
     "progress": null,
     "target": null
    },
@@ -716,7 +716,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-12-17T17:40:39Z",
-    "rarity": 19.2,
+    "rarity": 19.3,
     "progress": null,
     "target": "250000"
    },
@@ -729,7 +729,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-11-22T23:07:18Z",
-    "rarity": 38,
+    "rarity": 38.1,
     "progress": null,
     "target": "100000"
    },
@@ -742,7 +742,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 12,
+    "rarity": 12.1,
     "progress": "1",
     "target": "8"
    },
