@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-23T14:53:20.754Z",
+ "updated": "2026-12-23T20:39:38.199Z",
  "profile": {
   "presence": {
-   "online": false,
+   "online": true,
    "platform": "PS5",
-   "lastOnline": "2026-12-22T23:02:01.219Z",
-   "game": null,
-   "gameIcon": null
+   "lastOnline": "2026-12-23T19:37:23.540Z",
+   "game": "Tom Clancy’s Ghost Recon® Breakpoint",
+   "gameIcon": "http://gs2-sec.ww.prod.dl.playstation.net/gs2-sec/appkgo/prod/CUSA14390_00/2/i_0c80d7172fe73d3dffc0d25553caa27c70fd5d459051d5935719fa2ea5359d75/i/icon0.png"
   },
   "onlineId": "Stein_fsx11",
   "avatar": "http://static-resource.np.community.playstation.net/avatar_s/WWS_A/A2001_s.png",
@@ -79,7 +79,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-11-20T10:22:10Z",
-    "rarity": 66,
+    "rarity": 66.1,
     "progress": null,
     "target": null
    },
@@ -105,7 +105,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-12-13T17:39:09Z",
-    "rarity": 29.7,
+    "rarity": 29.9,
     "progress": null,
     "target": null
    },
@@ -118,7 +118,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 14.4,
+    "rarity": 14.5,
     "progress": null,
     "target": null
    },
@@ -131,7 +131,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 12.1,
+    "rarity": 12.2,
     "progress": null,
     "target": null
    },
@@ -157,7 +157,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-12-13T17:21:10Z",
-    "rarity": 29.9,
+    "rarity": 30,
     "progress": null,
     "target": null
    },
@@ -170,7 +170,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-12-22T21:32:32Z",
-    "rarity": 19.7,
+    "rarity": 19.8,
     "progress": null,
     "target": null
    },
@@ -183,7 +183,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 16.6,
+    "rarity": 16.7,
     "progress": null,
     "target": null
    },
@@ -196,7 +196,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 16.3,
+    "rarity": 16.4,
     "progress": null,
     "target": null
    },
@@ -209,7 +209,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 13.9,
+    "rarity": 14,
     "progress": null,
     "target": null
    },
@@ -274,7 +274,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 0.3,
+    "rarity": 0.4,
     "progress": "1",
     "target": "14"
    },
@@ -326,7 +326,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 19.5,
+    "rarity": 19.6,
     "progress": null,
     "target": null
    },
@@ -339,7 +339,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 12.6,
+    "rarity": 12.7,
     "progress": null,
     "target": null
    },
@@ -352,7 +352,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 18.8,
+    "rarity": 18.9,
     "progress": null,
     "target": null
    },
@@ -378,7 +378,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 7.3,
+    "rarity": 7.4,
     "progress": null,
     "target": null
    },
@@ -391,7 +391,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 12.4,
+    "rarity": 12.5,
     "progress": null,
     "target": null
    },
@@ -404,7 +404,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 1.3,
+    "rarity": 1.4,
     "progress": "0",
     "target": "18"
    },
@@ -469,7 +469,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-12-11T20:24:43Z",
-    "rarity": 33,
+    "rarity": 33.2,
     "progress": null,
     "target": null
    },
@@ -521,7 +521,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 2.7,
+    "rarity": 2.8,
     "progress": null,
     "target": null
    },
@@ -560,7 +560,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 3.8,
+    "rarity": 3.9,
     "progress": "0",
     "target": "5"
    },
@@ -573,7 +573,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 7.2,
+    "rarity": 7.3,
     "progress": null,
     "target": null
    },
@@ -599,7 +599,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 7.6,
+    "rarity": 7.7,
     "progress": "6",
     "target": "9"
    },
@@ -625,7 +625,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 13.2,
+    "rarity": 13.3,
     "progress": null,
     "target": null
    },
@@ -638,7 +638,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-12-09T21:17:29Z",
-    "rarity": 31.1,
+    "rarity": 31.2,
     "progress": null,
     "target": null
    },
@@ -651,7 +651,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 16.9,
+    "rarity": 17,
     "progress": null,
     "target": null
    },
@@ -664,7 +664,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-11-21T22:30:35Z",
-    "rarity": 12.5,
+    "rarity": 12.6,
     "progress": null,
     "target": "500"
    },
@@ -690,7 +690,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 21.2,
+    "rarity": 21.3,
     "progress": null,
     "target": null
    },
@@ -716,7 +716,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-12-17T17:40:39Z",
-    "rarity": 20.7,
+    "rarity": 20.8,
     "progress": null,
     "target": "250000"
    },
@@ -729,7 +729,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-11-22T23:07:18Z",
-    "rarity": 39.4,
+    "rarity": 39.5,
     "progress": null,
     "target": "100000"
    },
@@ -742,7 +742,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 12.9,
+    "rarity": 13,
     "progress": "1",
     "target": "8"
    },
@@ -755,7 +755,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-12-07T18:33:42Z",
-    "rarity": 16.4,
+    "rarity": 16.5,
     "progress": null,
     "target": "10"
    }
