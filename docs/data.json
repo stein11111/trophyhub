@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:28:42.256Z",
+ "updated": "2026-12-24T21:58:18.562Z",
  "profile": {
   "presence": {
    "online": false,
@@ -11,11 +11,11 @@
   "onlineId": "Stein_fsx11",
   "avatar": "http://static-resource.np.community.playstation.net/avatar_s/WWS_A/A2001_s.png",
   "level": 142,
-  "levelProgress": 50,
+  "levelProgress": 83,
   "tier": 2,
   "earned": {
    "bronze": 381,
-   "silver": 60,
+   "silver": 61,
    "gold": 25,
    "platinum": 0
   }
@@ -79,7 +79,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-11-20T10:22:10Z",
-    "rarity": 66.1,
+    "rarity": 66,
     "progress": null,
     "target": null
    },
@@ -105,7 +105,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-12-13T17:39:09Z",
-    "rarity": 30.2,
+    "rarity": 30.3,
     "progress": null,
     "target": null
    },
@@ -131,7 +131,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 12.4,
+    "rarity": 12.5,
     "progress": null,
     "target": null
    },
@@ -183,7 +183,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 17,
+    "rarity": 17.1,
     "progress": null,
     "target": null
    },
@@ -196,7 +196,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 16.7,
+    "rarity": 16.8,
     "progress": null,
     "target": null
    },
@@ -209,7 +209,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 14.3,
+    "rarity": 14.4,
     "progress": null,
     "target": null
    },
@@ -326,7 +326,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 19.9,
+    "rarity": 20,
     "progress": null,
     "target": null
    },
@@ -339,7 +339,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 12.8,
+    "rarity": 12.9,
     "progress": null,
     "target": null
    },
@@ -391,7 +391,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 12.8,
+    "rarity": 12.9,
     "progress": null,
     "target": null
    },
@@ -469,7 +469,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-12-11T20:24:43Z",
-    "rarity": 33.4,
+    "rarity": 33.5,
     "progress": null,
     "target": null
    },
@@ -534,7 +534,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 1.7,
+    "rarity": 1.8,
     "progress": null,
     "target": null
    },
@@ -547,7 +547,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-11-22T22:06:29Z",
-    "rarity": 10.4,
+    "rarity": 10.5,
     "progress": null,
     "target": null
    },
@@ -664,7 +664,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-11-21T22:30:35Z",
-    "rarity": 12.9,
+    "rarity": 13,
     "progress": null,
     "target": "500"
    },
@@ -690,7 +690,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 21.4,
+    "rarity": 21.5,
     "progress": null,
     "target": null
    },
@@ -716,7 +716,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-12-17T17:40:39Z",
-    "rarity": 21.1,
+    "rarity": 21.2,
     "progress": null,
     "target": "250000"
    },
@@ -755,7 +755,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-12-07T18:33:42Z",
-    "rarity": 16.7,
+    "rarity": 16.8,
     "progress": null,
     "target": "10"
    }
@@ -768,10 +768,10 @@
    "name": "EA SPORTS™ UFC® 6",
    "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR46385_00/85839830-8b9c-4ee8-9f3d-e377cd278213.png",
    "platform": "PS5",
-   "progress": 10,
+   "progress": 12,
    "earned": {
     "bronze": 6,
-    "silver": 1,
+    "silver": 2,
     "gold": 0,
     "platinum": 0
    },
@@ -781,7 +781,7 @@
     "gold": 3,
     "platinum": 1
    },
-   "lastPlayed": "2026-12-23T21:00:36Z",
+   "lastPlayed": "2026-12-24T20:27:22Z",
    "minutes": 0,
    "firstPlayed": null,
    "lastPlayedGame": null
