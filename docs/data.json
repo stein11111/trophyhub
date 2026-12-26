@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T09:54:01.248Z",
+ "updated": "2026-12-26T16:21:29.672Z",
  "profile": {
   "presence": {
    "online": true,
    "platform": "PS5",
-   "lastOnline": "2026-12-25T23:00:26.116Z",
+   "lastOnline": "2026-12-26T13:01:39.196Z",
    "game": null,
    "gameIcon": null
   },
@@ -79,7 +79,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-11-20T10:22:10Z",
-    "rarity": 65.1,
+    "rarity": 65,
     "progress": null,
     "target": null
    },
@@ -92,7 +92,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-11-21T17:09:25Z",
-    "rarity": 57.5,
+    "rarity": 57.4,
     "progress": null,
     "target": null
    },
@@ -105,7 +105,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-12-13T17:39:09Z",
-    "rarity": 30.3,
+    "rarity": 30.4,
     "progress": null,
     "target": null
    },
@@ -118,7 +118,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 15,
+    "rarity": 15.1,
     "progress": null,
     "target": null
    },
@@ -144,7 +144,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-11-20T17:28:29Z",
-    "rarity": 61.6,
+    "rarity": 61.5,
     "progress": null,
     "target": null
    },
@@ -170,7 +170,7 @@
     "hidden": true,
     "earned": true,
     "earnedAt": "2026-12-22T21:32:32Z",
-    "rarity": 20.4,
+    "rarity": 20.5,
     "progress": null,
     "target": null
    },
@@ -209,7 +209,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 14.6,
+    "rarity": 14.7,
     "progress": null,
     "target": null
    },
@@ -326,7 +326,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 20.1,
+    "rarity": 20.2,
     "progress": null,
     "target": null
    },
@@ -430,7 +430,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 0.2,
+    "rarity": 0.3,
     "progress": "0",
     "target": "3"
    },
@@ -456,7 +456,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 0.1,
+    "rarity": 0.2,
     "progress": "17",
     "target": "50"
    },
@@ -495,7 +495,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-11-20T09:40:42Z",
-    "rarity": 56.5,
+    "rarity": 56.4,
     "progress": null,
     "target": "100"
    },
@@ -625,7 +625,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 13.6,
+    "rarity": 13.7,
     "progress": null,
     "target": null
    },
@@ -677,7 +677,7 @@
     "hidden": true,
     "earned": false,
     "earnedAt": null,
-    "rarity": 3.2,
+    "rarity": 3.3,
     "progress": null,
     "target": null
    },
@@ -742,7 +742,7 @@
     "hidden": false,
     "earned": false,
     "earnedAt": null,
-    "rarity": 13.3,
+    "rarity": 13.4,
     "progress": "1",
     "target": "8"
    },
@@ -755,7 +755,7 @@
     "hidden": false,
     "earned": true,
     "earnedAt": "2026-12-07T18:33:42Z",
-    "rarity": 16.9,
+    "rarity": 17,
     "progress": null,
     "target": "10"
    }
